@@ -1,6 +1,6 @@
 import requests
 from datetime import datetime, timedelta
-from config import CLIENT_ID, CLIENT_SECRET, TOKEN_URL
+from open_sky_pipeline.src.common.config import CLIENT_ID, CLIENT_SECRET, TOKEN_URL
 
 
 
